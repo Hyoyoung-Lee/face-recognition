@@ -1,0 +1,12 @@
+# 대용량 모델 파일
+*.dat
+*.pb
+
+# 생성된 결과물
+*_output.mp4
+
+# Jupyter 체크포인트
+.ipynb_checkpoints/
+
+# macOS 시스템 파일
+.DS_Store
